@@ -1,0 +1,166 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: #f0f7ed;
+    color: #23452c;
+}
+
+header {
+    background: #176b38;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: bold;
+}
+
+header p {
+    margin: 8px;
+}
+
+header select {
+    padding: 8px;
+    border-radius: 8px;
+    border: none;
+    margin-top: 10px;
+}
+
+.container {
+    max-width: 850px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.welcome {
+    text-align: center;
+    padding: 25px;
+}
+
+.welcome h1 {
+    color: #176b38;
+    margin-bottom: 12px;
+}
+
+.welcome p {
+    margin: 8px;
+    color: #54715a;
+}
+
+.features {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin: 20px 0;
+}
+
+.features button {
+    padding: 15px;
+    background: white;
+    border: 1px solid #b8d8bd;
+    border-radius: 12px;
+    color: #176b38;
+    font-size: 15px;
+    cursor: pointer;
+}
+
+.features button:hover {
+    background: #d9f0dc;
+}
+
+.chat-box {
+    background: white;
+    padding: 20px;
+    border-radius: 15px;
+    box-shadow: 0 3px 12px #00000015;
+}
+
+#chat-messages {
+    min-height: 200px;
+    max-height: 350px;
+    overflow-y: auto;
+    padding: 12px;
+}
+
+.bot-message,
+.user-message {
+    padding: 13px;
+    border-radius: 12px;
+    margin: 12px 0;
+    line-height: 1.6;
+    white-space: pre-line;
+}
+
+.bot-message {
+    background: #e2f4e4;
+    text-align: left;
+}
+
+.user-message {
+    background: #176b38;
+    color: white;
+    text-align: right;
+    margin-left: 15%;
+}
+
+.input-area {
+    display: flex;
+    gap: 8px;
+    margin-top: 15px;
+}
+
+.input-area input[type="text"] {
+    flex: 1;
+    min-width: 0;
+    padding: 13px;
+    border: 1px solid #b8d8bd;
+    border-radius: 10px;
+}
+
+.input-area button,
+.upload-btn {
+    background: #176b38;
+    color: white;
+    border: none;
+    padding: 13px;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+#image-name {
+    font-size: 13px;
+    margin-top: 8px;
+}
+
+footer {
+    background: #176b38;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+@media (max-width: 600px) {
+    .container {
+        padding: 12px;
+    }
+
+    .welcome h1 {
+        font-size: 23px;
+    }
+
+    .features button {
+        font-size: 13px;
+        padding: 12px 5px;
+    }
+
+    .chat-box {
+        padding: 12px;
+    }
+}
