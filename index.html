@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Agriculture Assistant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">🌱 AgriBot</div>
+        <p>AI Agriculture Assistant</p>
+        <select id="language">
+            <option value="en">English</option>
+            <option value="kn">ಕನ್ನಡ</option>
+        </select>
+    </header>
+
+    <main class="container">
+
+        <div class="welcome">
+            <h1>Welcome to AgriBot 🌾</h1>
+            <p>Your smart farming assistant</p>
+            <p>Ask anything about agriculture!</p>
+        </div>
+
+        <div class="features">
+            <button onclick="quickAsk('Crop disease')">🌿 Crop Disease</button>
+            <button onclick="quickAsk('Fertilizer')">🧪 Fertilizer</button>
+            <button onclick="quickAsk('Irrigation')">💧 Irrigation</button>
+            <button onclick="quickAsk('Weather')">🌦️ Weather</button>
+            <button onclick="quickAsk('Pest prevention')">🐛 Pest Control</button>
+            <button onclick="quickAsk('Crop selection')">🌾 Crop Selection</button>
+            <button onclick="quickAsk('Market price')">📈 Market Price</button>
+        </div>
+
+        <section class="chat-box">
+            <div id="chat-messages">
+                <div class="bot-message">
+                    Namaste! 🙏 Welcome to AgriBot.
+                    How can I help you with farming today?
+                </div>
+            </div>
+
+            <div class="input-area">
+                <label for="image-upload" class="upload-btn">
+                    📷
+                </label>
+                <input type="file" id="image-upload"
+                       accept="image/*" hidden>
+
+                <input type="text" id="user-input"
+                       placeholder="Ask your farming question...">
+
+                <button onclick="sendMessage()">➤</button>
+            </div>
+            <p id="image-name"></p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>🌱 AgriBot | Smart Farming for a Better India 🇮🇳</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
