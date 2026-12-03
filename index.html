@@ -47,15 +47,29 @@
                 <label for="image-upload" class="upload-btn">
                     📷
                 </label>
-                <input type="file" id="image-upload"
-                       accept="image/*" hidden>
+                <div class="input-area">
 
-                <input type="text" id="user-input"
-                       placeholder="Ask your farming question...">
+    <label for="image-upload" class="upload-btn">
+        📷 Scan Leaf
+    </label>
 
-                <button onclick="sendMessage()">➤</button>
-            </div>
-            <p id="image-name"></p>
+    <input type="file" id="image-upload"
+           accept="image/*" capture="environment" hidden>
+
+    <input type="text" id="user-input"
+           placeholder="Ask your farming question...">
+
+    <button onclick="startVoiceInput()">🎤</button>
+
+    <button onclick="sendMessage()">➤</button>
+
+</div>
+
+<p id="image-name"></p>
+
+<img id="image-preview" hidden
+     style="max-width:200px; margin:10px;">
+    
         </section>
 
     </main>
